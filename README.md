@@ -1,10 +1,35 @@
-# WORKSHOP Automation V2.1.0
+<div align="center">
 
-Complete workshop management system for Google Workspace — built by **Finance Club PSTU**.
+<img src=".github/assets/logo.jpg" alt="WORKSHOP Automation logo" width="112" height="112" />
+
+# WORKSHOP Automation
+
+**Complete workshop management for Google Workspace.**
+
+Built by Finance Club PSTU. Handles the full workshop lifecycle: creation, registration, reminders, attendance, certificates and public verification.
+
+[![Live](https://img.shields.io/badge/Live-Certificate%20verification-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://financeclubpstu.vercel.app/verify)
+[![Google%20Apps%20Script](https://img.shields.io/badge/Google%20Apps%20Script-111111?style=for-the-badge)](#tech-stack)
+
+**[Open WORKSHOP Automation](https://financeclubpstu.vercel.app/verify)**
+
+</div>
+
+## Screenshots
+
+<div align="center">
+
+<img src=".github/assets/screenshot-desktop.png" alt="WORKSHOP Automation desktop screenshot" width="820" />
+
+| Phone |
+| :---: |
+| <img src=".github/assets/screenshot-phone.png" alt="WORKSHOP Automation phone screenshot" width="300" /> |
+
+</div>
 
 Handles the full workshop lifecycle: **creation → registration → reminders → attendance → certificates → verification**.
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 workshop-automation-v2/
@@ -19,7 +44,7 @@ workshop-automation-v2/
     └── custom.html              ← Custom broadcast email (standalone)
 ```
 
-## 🚀 Setup Instructions
+## Setup Instructions
 
 ### Prerequisites
 - Google account
@@ -74,7 +99,7 @@ workshop-automation-v2/
 ### Step 7: Install Triggers
 Run `reinstallScheduler` from the function dropdown to set up the 1-minute scheduler trigger.
 
-## 🔄 How It Works
+## How It Works
 
 ### System Diagram
 
@@ -121,7 +146,7 @@ Run `reinstallScheduler` from the function dropdown to set up the 1-minute sched
     └── Test Runs/      ← Test certificates
 ```
 
-## 🏆 Certificate System
+## Certificate System
 
 ### Changing the Certificate Design
 1. Open your **Certificate Master** Google Slides presentation
@@ -144,7 +169,7 @@ Run `reinstallScheduler` from the function dropdown to set up the 1-minute sched
 | Send Certificate | ☑ = send, ☐ = don't send |
 | Date/Time | Can be before, during, or after workshop |
 
-## 📧 Email Templates
+## Email Templates
 
 All templates support **dark mode** (auto-adapts to reader's device).
 
@@ -160,7 +185,7 @@ All templates support **dark mode** (auto-adapts to reader's device).
 
 **Certificate:** `{{participant_name}}`, `{{workshop_name}}`, `{{certificate_type}}`, `{{certificate_id}}`, `{{event_date}}`, `{{season}}`, `{{verification_url}}`
 
-## 🧪 Self Test
+## Self Test
 
 Fixed timing — no configuration needed:
 - **0 min:** Registration email (immediate)
@@ -168,11 +193,11 @@ Fixed timing — no configuration needed:
 - **+3 min:** Certificate email
 - **Attendance** (optional): When ON, certificate sends 1 min after form fill
 
-## 📬 Custom Email
+## Custom Email
 
 Send broadcasts: pick workshop → choose recipients → write message → preview → send.
 
-## ⚙️ Key Functions
+## Key Functions
 
 | Function | Description |
 |----------|-------------|
@@ -182,13 +207,34 @@ Send broadcasts: pick workshop → choose recipients → write message → previ
 | `rebuildAllSheetsUI` | Rebuilds sheet interfaces |
 | `verifyCertificate` | Verifies certificate ID |
 
-## 📄 License
+## License
 
 MIT License.
 
-## 👥 Credits
+## Credits
 
 Built by **Finance Club PSTU** — Learn · Grow · Connect · Create Impact
 
 ---
 *V2.1.0 — Cleaned codebase, simplified Self Test, dark mode emails, precise 1-minute scheduling.*
+
+## Privacy and safety
+
+- Participant data stays in your own Google Sheet.
+- Certificates are verified by ID only on the public page.
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Platform | Google Apps Script |
+| Data | Google Sheets |
+| Certificates | Google Slides |
+| Forms | Google Forms |
+| Verification | Vercel frontend + Apps Script API |
+
+## Author
+
+**Sudipto Kumar (Karn)**
+
+[Portfolio](https://sudiptokumar.vercel.app) · [GitHub](https://github.com/SudiptoKumar) · [LinkedIn](https://www.linkedin.com/in/sudipto-kumar) · [Support](https://buymeacoffee.com/sudiptokumar)
