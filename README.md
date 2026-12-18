@@ -25,22 +25,22 @@ Built by Finance Club PSTU. Handles the full workshop lifecycle: creation, regis
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="WORKSHOP Automation phone screenshot" width="300" /> |
 
+
 </div>
 
 Handles the full workshop lifecycle: **creation → registration → reminders → attendance → certificates → verification**.
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Workshop creation | Control Center dashboard in Google Sheets |
-| Registration | Auto-created Google Forms |
-| Reminders | Scheduled email templates |
-| Attendance | Participant tracking per workshop |
-| Certificates | Generated from Google Slides |
-| Verification | Public certificate ID check |
-| Custom email | Broadcast tool with placeholders |
-| Self test | Built-in testing interface |
+- **Workshop creation** — Control Center dashboard in Google Sheets
+- **Registration** — Auto-created Google Forms
+- **Reminders** — Scheduled email templates
+- **Attendance** — Participant tracking per workshop
+- **Certificates** — Generated from Google Slides
+- **Verification** — Public certificate ID check
+- **Custom email** — Broadcast tool with placeholders
+- **Self test** — Built-in testing interface
+
 
 ## Project Structure
 
@@ -174,22 +174,20 @@ Run `reinstallScheduler` from the function dropdown to set up the 1-minute sched
    - `{{signatory_title}}`
 
 ### Certificate Settings (Control Center)
-| Setting | Description |
-|---------|-------------|
-| Certificate type | e.g., "Certificate of Participation" |
-| Signatory | Name and title |
-| Master Template | Which Slides template to use |
-| Send Certificate | ☑ = send, ☐ = don't send |
-| Date/Time | Can be before, during, or after workshop |
+- **Certificate type** — e.g., "Certificate of Participation"
+- **Signatory** — Name and title
+- **Master Template** — Which Slides template to use
+- **Send Certificate** — ☑ = send, ☐ = don't send
+- **Date/Time** — Can be before, during, or after workshop
+
 
 ## Email Templates
 
 All templates support **dark mode** (auto-adapts to reader's device).
 
-| File | Description |
-|------|-------------|
-| `email/templates.js` | JS module with all templates + `renderEmailTemplate()` |
-| `email/*.html` | Standalone HTML versions |
+- **`email/templates.js`** — JS module with all templates + `renderEmailTemplate()`
+- **`email/*.html`** — Standalone HTML versions
+
 
 ### Placeholders
 **Common:** `{{organization_name}}`, `{{logo_url}}`, `{{facebook_url}}`, `{{instagram_url}}`, `{{linkedin_url}}`, `{{support_email}}`, `{{current_year}}`
@@ -212,13 +210,12 @@ Send broadcasts: pick workshop → choose recipients → write message → previ
 
 ## Key Functions
 
-| Function | Description |
-|----------|-------------|
-| `setupSystem` | Initial sheet setup |
-| `createWorkshop` | Creates workshop from Control Center |
-| `reinstallScheduler` | Installs 1-minute scheduler trigger |
-| `rebuildAllSheetsUI` | Rebuilds sheet interfaces |
-| `verifyCertificate` | Verifies certificate ID |
+- **`setupSystem`** — Initial sheet setup
+- **`createWorkshop`** — Creates workshop from Control Center
+- **`reinstallScheduler`** — Installs 1-minute scheduler trigger
+- **`rebuildAllSheetsUI`** — Rebuilds sheet interfaces
+- **`verifyCertificate`** — Verifies certificate ID
+
 
 ## License
 
@@ -238,13 +235,12 @@ Built by **Finance Club PSTU** — Learn · Grow · Connect · Create Impact
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Platform | Google Apps Script |
-| Data | Google Sheets |
-| Certificates | Google Slides |
-| Forms | Google Forms |
-| Verification | Vercel frontend + Apps Script API |
+- **Platform** — Google Apps Script
+- **Data** — Google Sheets
+- **Certificates** — Google Slides
+- **Forms** — Google Forms
+- **Verification** — Vercel frontend + Apps Script API
+
 
 ## Author
 
