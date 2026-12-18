@@ -29,6 +29,19 @@ Built by Finance Club PSTU. Handles the full workshop lifecycle: creation, regis
 
 Handles the full workshop lifecycle: **creation → registration → reminders → attendance → certificates → verification**.
 
+## Features
+
+| Feature | What it does |
+| --- | --- |
+| Workshop creation | Control Center dashboard in Google Sheets |
+| Registration | Auto-created Google Forms |
+| Reminders | Scheduled email templates |
+| Attendance | Participant tracking per workshop |
+| Certificates | Generated from Google Slides |
+| Verification | Public certificate ID check |
+| Custom email | Broadcast tool with placeholders |
+| Self test | Built-in testing interface |
+
 ## Project Structure
 
 ```
